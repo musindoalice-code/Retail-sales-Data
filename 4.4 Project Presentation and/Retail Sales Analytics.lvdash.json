@@ -5,7 +5,7 @@
       "displayName": "Retail Sales Data",
       "config": {
         "version": "1.1",
-        "source": "SELECT \n  _c0 AS transaction_id,\n  CAST(_c1 AS DATE) AS date,\n  _c2 AS customer_id,\n  _c3 AS gender,\n  CAST(_c4 AS INT) AS age,\n  _c5 AS product_category,\n  CAST(_c6 AS INT) AS quantity,\n  CAST(_c7 AS DECIMAL(10,2)) AS price_per_unit,\n  CAST(_c8 AS DECIMAL(10,2)) AS total_amount\nFROM sales.default.sales_retail_dataset WHERE _c0 != 'Transaction ID'\n",
+        "source": "SELECT \n  `Transaction ID` AS transaction_id,\n  CAST(`Date` AS DATE) AS date,\n  `Customer ID` AS customer_id,\n  `Gender` AS gender,\n  CAST(`Age` AS INT) AS age,\n  `Product Category` AS product_category,\n  CAST(`Quantity` AS INT) AS quantity,\n  CAST(`Price per Unit` AS DECIMAL(10,2)) AS price_per_unit,\n  CAST(`Total Amount` AS DECIMAL(10,2)) AS total_amount\nFROM sales.default.sales_retail_dataset\n",
         "dimensions": [
           {
             "name": "date",
